@@ -1,7 +1,7 @@
 import os
 import shutil
 
-folder = r"C:\Users\LENOVO\OneDrive\Desktop\sampledownloads"
+folder = input("Enter folder path:")
 folders =["Images","PDFs","Audio","Videos","PPTX"]
 
 for folder_name in folders:
